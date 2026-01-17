@@ -1,0 +1,70 @@
+<!-- Length 
+Characters
+ - caps - lowercase - special Characters - number -->
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Random Password Generator</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Section tag allows us to encapsulate our header and center that as well as our form, hence why they both have the same class -->
+    <section class="center">
+      <script src="script.js"></script>
+      <h2>Random Password Generator</h2>
+
+      <form class="center">
+        <div class="passwordlength">
+          <label for="length"><strong>Password Length</strong></label>
+          <input
+            type="number"
+            id="length"
+            name="length"
+            min="4"
+            max="20"
+            value="4"
+          />
+        </div>
+        <div class="checkboxes">
+          <p>
+            <strong>What would you like your password to include?</strong>
+          </p>
+          <div>
+            <input type="checkbox" id="lowercase" name="lowercase" checked />
+            <label for="lowercase">Lowercase Characters</label>
+          </div>
+
+          <div>
+            <input type="checkbox" id="uppercase" name="uppercase" />
+            <label for="uppercase">Uppercase Characters</label>
+          </div>
+
+          <div>
+            <input type="checkbox" id="specialchars" name="specialchars" />
+            <label for="specialchars">Special Characters</label>
+          </div>
+
+          <div>
+            <input type="checkbox" id="numbers" name="numbers" />
+            <label for="numbers">Numbers (0-9)</label>
+          </div>
+        </div>
+        <!-- Created new div to add generated password between button and properties -->
+        <div id="hooray"></div>
+        <div id="box">
+          <span id="password"></span>
+          <button class="copy" type="button" onclick="copyToClipboard()">
+            Copy
+          </button>
+        </div>
+        <br />
+        <button type="button" onclick="generatePassword()">
+          Generate password
+        </button>
+      </form>
+    </section>
+  </body>
+</html>
